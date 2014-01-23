@@ -34,6 +34,17 @@ _More details on settings to be added later_
 ### Legends
 Clicking on a legend will hide that series. Clicking on the colored line will open a color selector. In this popup you can change the the series Y-axis to a second Y-axis (Very useful for showing different related metrics on the same graph that have different scales). 
 
+### Drag and drop
+By clicking and dragging a graph title you will start a drag drop operation that will show you possible drop zones. 
+
+Tips:
+- Click the graph title and in the dropdown menu quickly change span or duplicate the panel.
+- Ctrl+S Saves the current dashboard
+- Ctrl+F Opens the dashboard finder / search 
+- Ctrl+H Hides all controls (good for tv displays) 
+- Hit Escape to exit graph when in fullscreen or edit mode
+- Click the Save icon in the menu to save the dashboard with a new name
+- Click the Save icon in the menu and then advanced to export the dashboard to json file, or set it as your default dashboard.
 
  
 
