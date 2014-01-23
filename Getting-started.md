@@ -1,5 +1,6 @@
 ###Editing dashboards
-Click the configure dashboard button on the top menu to the right to open the dashboard settings. Here you can set dashboard title, theme, create, delete and move rows, and much more. __(More detail will be added)__
+Click the configure dashboard button on the top menu to the right to open the dashboard settings. Here you can set dashboard title, theme, create, delete and move rows, and much more. _(More detail will be added)_ 
+The "Import" and "Metrics" tabs contain features that are not ready yet.   
 
 ###Editing Rows
 In the dashboard view you will have rows and panels. Each panel can have a specified span (1-12). You can configure the row height and panels by hovering over the orange marker to the left of the row and click on the configure button that will appear. This will open the row editor modal. In the row editor you can set the row height and add, delete panels and set column span for panels. 
@@ -20,19 +21,19 @@ The edit mode tabs are:
 It is in the _Targets_ tab that you will spend the majority of your time. To add a graphite target click the _Add target_ button. This should add a target row with a "select metric" link followed by a plus icon. Click the select metric link and it should open a dropdown of the top level metric directories, select one to get another select metric link for the next segment (node), continue to you reached the leaf node. 
 
 #####Side note
-If at any point you find the target editor buggy or not just suitable to what you want to do. Just click the pen icon to the right top edit the target in a normal text box. 
+If at any point you find the target editor buggy or not just suitable to what you want to do. Just click the pen icon to the right to edit the target in a normal text box. 
 
 To add a function click the plus icon. Once a function has been added you can click on the function to edit parameters. The function editing and the whole clickable metric node segments is no way complete or optimal yet. There are many cases of graphite target expressions and functions that are not supported right now (like functions that take multiple series lists). But this can and will be improved in the future to support more cases. The function editing will also be improved as well as the add function menu (add quick search / autocomplete for example). 
 
 You can duplicate any target by clicking the cog icon to the right. 
 
 #### Style editor
-An important setting in the style editor is the null point mode. This controls similar behavior as the "connected line", "draw null as zero" options have in the standard graphite editor. Another great setting is the Y formats. If you metric represents bytes the bytes format will present a nicer Y-axis. For example (10 KB, 100 MB, 5 GB, etc). 
+An important setting in the style editor is the null point mode. This controls similar behavior as the "connected line", "draw null as zero" options have in the standard graphite editor. Another great setting is the Y formats. If your metric represents bytes the bytes format will present a nicer Y-axis. For example (10 KB, 100 MB, 5 GB, etc). 
 
 _More details on settings to be added later_
 
 ### Legends
-Clicking on a legend will hide that series. Clicking on the colored line will open a color selector. In this popup you can change the the series Y-axis to a second Y-axis (Very useful for showing different related metrics on the same graph that have different scales). 
+Clicking on a legend will hide that series. Clicking on the colored line will open a color selector. In this popup you can change the the series Y-axis to a second Y-axis. This is very useful for showing different related metrics on the same graph that have different scales. 
 
 ### Drag and drop
 By clicking and dragging a graph title you will start a drag drop operation that will show you possible drop zones. 
