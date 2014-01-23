@@ -24,6 +24,19 @@ If at any point you find the target editor buggy or not just suitable to what yo
 
 To add a function click the plus icon. Once a function has been added you can click on the function to edit parameters. The function editing and the whole clickable metric node segments is no way complete or optimal yet. There are many cases of graphite target expressions and functions that are not supported right now (like functions that take multiple series lists). But this can and will be improved in the future to support more cases. The function editing will also be improved as well as the add function menu (add quick search / autocomplete for example). 
 
+You can duplicate any target by clicking the cog icon to the right. 
+
+#### Style editor
+An important setting in the style editor is the null point mode. This controls similar behavior as the "connected line", "draw null as zero" options have in the standard graphite editor. Another great setting is the Y formats. If you metric represents bytes the bytes format will present a nicer Y-axis. For example (10 KB, 100 MB, 5 GB, etc). 
+
+_More details on settings to be added later_
+
+### Legends
+Clicking on a legend will hide that series. Clicking on the colored line will open a color selector. In this popup you can change the the series Y-axis to a second Y-axis (Very useful for showing different related metrics on the same graph that have different scales). 
+
+
+ 
+
 
 
 
