@@ -38,6 +38,10 @@ Clicking on a legend will hide that series. Clicking on the colored line will op
 ### Drag and drop
 By clicking and dragging a graph title you will start a drag drop operation that will show you possible drop zones. 
 
+### Templating
+Open the dashboard settings. Under the controls tab there is a _Pulldowns_ section. Enable filtering and close the
+dashboard settings. You should now see a filtering row below the header. Click the plus icon to add a new filter (i.e. template property). Set the the name and graphite metric query. For example "prod.my_app.servers.*" will generate a filter with all available servers. Now that you have defined your template filter you can open any graph in edit mode and either click on a metric segment and select your filter or if you use the text editor put [[filter_name]] any where in the target expression. In the dashboard view you can now click the filter link and select any of the available node segments and have all graphs update with that templated segment replaced with the value you selected. 
+
 Tips:
 - Click the graph title and in the dropdown menu quickly change span or duplicate the panel.
 - Ctrl+S Saves the current dashboard
