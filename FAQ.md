@@ -5,4 +5,8 @@
 * **Q.** How do I exit graph edit mode? 
 
   **A.** Hit the escape key or click the graph title and select edit again.  
+
+* **Q.** How do delete a dashboard? 
+
+  **A.** Locate the dashboard in the search/open dashboard popup (CTRL+F) and click the X on the left side.  
  
