@@ -6,7 +6,7 @@ Replace graphiteUrl setting in config.js with datasources, example:
  datasources: {
    data_center_us: { type: 'graphite',  url: 'http://<graphite_url>',  default: true },
    data_center_eu: { type: 'graphite',  url: 'http://<graphite_url>' }
- }
+ },
  
 ```
 
