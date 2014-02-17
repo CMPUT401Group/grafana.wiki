@@ -1,3 +1,6 @@
+
+This video contains a short intro demo and a guide for creating dashboards, editing graphs and created templated dashboards: http://www.youtube.com/watch?v=OUvJamHeMpw
+
 ###Editing dashboards
 Click the configure dashboard button on the top menu to the right to open the dashboard settings. Here you can set dashboard title, theme, create, delete and move rows, and much more. _(More detail will be added)_ 
 The "Import" and "Metrics" tabs contain features that are not ready yet.   
