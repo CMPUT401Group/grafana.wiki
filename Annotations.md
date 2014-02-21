@@ -1,4 +1,4 @@
-To enable annotations open dashboard settings and the controls tab. Under feature toggles you will find the checkbox for annotaions. 
+To enable annotations open dashboard settings and the controls tab. Under feature toggles you will find the checkbox for annotations. 
 
 When enabled they will appear in the sub menu controls area. 
 ![](http://grafana.org/assets/img/annotations_submenu1.png)
