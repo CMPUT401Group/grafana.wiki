@@ -6,7 +6,7 @@ When enabled they will appear in the submenu controls area.
 Click the cog wheel to open the dialog where you can add & edit annotations. 
 ![](http://grafana.org/assets/img/annotations_dialog1.png)
 
-Currently only two types of annotations are available. Graphite metrics (standard graphite targets) and graphite events. Select the type you want and enter either a any graphite target expression or tags if you use graphite events. To control how annotations are displayed you can select the color of the icon, the size and if you want a vertical line (like drawAsInfinite), and the color of the vertical line. 
+Currently only two types of annotations are available. Graphite metrics (standard graphite targets) and graphite events. Select the type you want and enter either a graphite target expression or tags if you use graphite events. To control how annotations are displayed you can select the icon color, size, vertical line (like drawAsInfinite), line color. 
 
 Annotations by default look like this:
 ![](http://grafana.org/assets/img/annotated_graph1.png)
