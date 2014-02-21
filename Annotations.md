@@ -1,12 +1,12 @@
 To enable annotations open dashboard settings and the controls tab. Under feature toggles you will find the checkbox for annotaions. 
 
-When enabled they will appear in the submenu controls area. 
+When enabled they will appear in the sub menu controls area. 
 ![](http://grafana.org/assets/img/annotations_submenu1.png)
 
 Click the cog wheel to open the dialog where you can add & edit annotations. 
 ![](http://grafana.org/assets/img/annotations_dialog1.png)
 
-Currently only two types of annotations are available. Graphite metrics (standard graphite targets) and graphite events. Select the type you want and enter either a graphite target expression or tags if you use graphite events. To control how annotations are displayed you can select the icon color, size, vertical line (like drawAsInfinite), line color. 
+Currently only two types of annotations are available. Graphite metrics (standard graphite targets) and graphite events. Select the type you want and enter either a graphite target expression or tags if you use graphite events. To control how annotations are displayed you can select the icon color, size, vertical line (like drawAsInfinite) and line color. 
 
 Annotations by default look like this:
 ![](http://grafana.org/assets/img/annotated_graph1.png)
