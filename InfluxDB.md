@@ -5,6 +5,7 @@ Comment out graphiteUrl setting, and add this to config.js:
 ```js
    datasources: {      
       influx: {
+        default: true,
         type: 'influxdb',
         url: 'http://<your_influx_db_server>:8086/db/<db_name>',
         username: 'test',
