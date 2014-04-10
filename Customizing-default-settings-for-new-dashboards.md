@@ -5,12 +5,14 @@ The simplest way to check the value of a setting is to export a dashboard using 
 Examples
 
 Change default time correction from "browser" to UTC:
+
 add 
 ```
 "timezone":"utc"
 ```
 
 Change default style from "dark" to "light"
+
 add
 ```
 "style":"light"
