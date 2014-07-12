@@ -12,3 +12,5 @@ Replace graphiteUrl setting in config.js with datasources, example:
 
 Then you should be able to select datasource in the general tab in the graphite panel settings:
 ![](http://grafana.org/assets/img/multiple_datasources.png)
+
+The multiple datasource list is now on the query editor directly next to the "Add query" button.
