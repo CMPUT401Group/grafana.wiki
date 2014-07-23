@@ -44,3 +44,5 @@ for (var i = 0; i < rows; i++) {
 
 }
 ```
+
+A bit more complex example: http://anatolijd.blogspot.com/2014/07/scripting-grafana-dashboards.html
