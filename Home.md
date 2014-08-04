@@ -1,1 +1,1 @@
-Welcome to the grafana wiki!
+Documentation at http://grafana.org/docs/
