@@ -1,4 +1,6 @@
-Metrics - a list of statistics being fed into our system that might indicate poor performance of client's web-app such as *request execution time
+Metrics - a list of statistics being fed into our system that might indicate poor performance of client's web-app such as 
+
+*request execution time
 *request in que
 *browser exception
 *browser page load time
